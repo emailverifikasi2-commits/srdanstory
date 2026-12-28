@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://emailverifikasi2-commits.github.io/srdanstory/sitemap.xml
